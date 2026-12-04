@@ -2,6 +2,8 @@
 
 Agrovia is an AI farming assistant for Turkish farmers. Farmers chat with **Agro**, an advisor that learns their region, crop and field size through a natural conversation and then gives short, practical recommendations.
 
+The long-term goal is a full AI farm platform that also acts as the farmer's accountant, tracking income and expenses and giving financial advice.
+
 Live site: [agrovia.online](https://agrovia.online)
 
 ## Structure
@@ -28,4 +30,6 @@ Open `frontend/index.html` in a browser. The chat calls the backend's `POST /ai`
 - [ ] Read the port from `process.env.PORT` and the API URL from config instead of hard-coding them
 - [ ] Keep conversation history per user on the server
 - [ ] Add tests for the `/ai` endpoint
-- [ ] <!-- add your own next steps here -->
+- [ ] Farm accounting: income and expense tracking per crop and season
+- [ ] AI bookkeeping assistant: Agro reads the ledger, answers questions like "Was wheat profitable this year?" and flags unusual costs
+- [ ] Grow Agrovia from a chat assistant into an AI-powered farm management platform
